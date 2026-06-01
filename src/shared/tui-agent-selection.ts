@@ -33,7 +33,8 @@ export const TUI_AGENT_AUTO_PICK_ORDER = [
   'qwen-code',
   'rovo',
   'hermes',
-  'openclaw'
+  'openclaw',
+  'metalcraft'
 ] as const satisfies readonly TuiAgent[]
 
 export function pickTuiAgent(

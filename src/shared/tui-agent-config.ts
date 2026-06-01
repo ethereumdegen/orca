@@ -300,6 +300,15 @@ export const TUI_AGENT_CONFIG: Record<TuiAgent, TuiAgentConfig> = {
     launchCmd: 'grok',
     expectedProcess: 'grok',
     promptInjectionMode: 'stdin-after-start'
+  },
+  // Why: metalcraft-agent runs one-shot and EXITS when given a positional task,
+  // which would quit the terminal after a single turn. Launch its interactive
+  // REPL (default Orchestrator persona) and type the prompt in after start.
+  metalcraft: {
+    detectCmd: 'metalcraft-agent',
+    launchCmd: 'metalcraft-agent',
+    expectedProcess: 'metalcraft-agent',
+    promptInjectionMode: 'stdin-after-start'
   }
 }
 

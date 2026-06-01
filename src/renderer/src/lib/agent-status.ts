@@ -125,7 +125,8 @@ const WELL_KNOWN_LABELS: Record<string, string> = {
   droid: 'Droid',
   'command-code': 'Command Code',
   grok: 'Grok',
-  hermes: 'Hermes'
+  hermes: 'Hermes',
+  metalcraft: 'Metalcraft'
 }
 
 export function formatAgentTypeLabel(agentType: AgentType | null | undefined): string {
@@ -179,7 +180,8 @@ const ICONABLE_AGENT_TYPES: Record<TuiAgent, true> = {
   hermes: true,
   openclaw: true,
   copilot: true,
-  grok: true
+  grok: true,
+  metalcraft: true
 }
 
 export function agentTypeToIconAgent(agentType: AgentType | null | undefined): TuiAgent | null {

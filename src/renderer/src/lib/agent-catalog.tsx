@@ -233,6 +233,13 @@ export const AGENT_CATALOG: AgentCatalogEntry[] = [
     cmd: 'openclaw',
     faviconDomain: 'openclaw.ai',
     homepageUrl: 'https://github.com/openclaw/openclaw'
+  },
+  {
+    id: 'metalcraft',
+    label: 'Metalcraft',
+    cmd: 'metalcraft-agent',
+    faviconDomain: 'github.com',
+    homepageUrl: 'https://github.com/rust4ai/metalcraft'
   }
 ]
 
